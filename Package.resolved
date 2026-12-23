@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/evalship-hq/tinyeval-swift",
       "state" : {
-        "revision" : "8ee1f117656d368c81c85945b813f61f7ac675ac",
-        "version" : "0.11.0"
+        "revision" : "8b3a2cab6eee0ea2c0efa3f334dfcef15c05db3a",
+        "version" : "0.13.0"
       }
     }
   ],
